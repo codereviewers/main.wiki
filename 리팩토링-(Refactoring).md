@@ -110,10 +110,24 @@
 
 ## Refactoring Use Case
 > 케이스 별 리팩토링 사례
+
+### 1. Naming
 ![cleancode1](https://user-images.githubusercontent.com/8435910/58442936-b4e41700-8129-11e9-8517-02312ab76167.JPG)
+
+### 2. Style
 ![cleancode2](https://user-images.githubusercontent.com/8435910/58442939-b6adda80-8129-11e9-8886-d0e7c0a4b1fe.JPG)
+
+### 3. Comment
 ![cleancode3](https://user-images.githubusercontent.com/8435910/58442940-b9a8cb00-8129-11e9-97fc-f561515afbdf.JPG)
+
+### 4. Dead(Unused) Code
 ![cleancode4](https://user-images.githubusercontent.com/8435910/58442941-ba416180-8129-11e9-954d-326e3b7c6369.JPG)
+
+### 5. Method (Parameter)
 ![cleancode5-1](https://user-images.githubusercontent.com/8435910/58442942-ba416180-8129-11e9-934a-eba092bf10d3.JPG)
+
+### 5. Method (Implementation)
 ![cleancode5-2](https://user-images.githubusercontent.com/8435910/58442944-bb728e80-8129-11e9-9d14-832f371dc5ec.JPG)
+
+### 6. Method (Single Responsibility)
 ![cleancode5-3](https://user-images.githubusercontent.com/8435910/58442945-bb728e80-8129-11e9-8ab8-7e4b1d984297.JPG)
