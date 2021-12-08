@@ -49,7 +49,7 @@ https://www.planetgeek.ch/wp-content/uploads/2014/11/Clean-Code-V2.4.pdf
 * 의도를 분명히 밝혀 Naming 하라
  - 변수나 함수의 클래스의 존재의 이유와 사용방법등을 알기 쉽게 작성해야 한다
  - 코드가 하는 일을 짐작하기 쉽게 작성해야 한다
-<pre><code>
+```java
 //나쁜 예
 int d; // 경과 시간
 // d는 아무런 의미가 드러나지도 않으며 경과시간이나 날짜 수라는 느낌도 들지 않는다.
@@ -59,12 +59,12 @@ int elapsedTimeInDays;
 int daysSinceCreation;
 int fileAgeInDays;
 // 해당 변수가 어떠한 역할을 하는지 알기 쉽다.
-</code></pre>
+```
 
 * 잘못된 정보를 피해서  Naming 하라.
  - Naming 시에 잘못된 의미를 담은 단어를 사용해서는 안된다.
  - 서로 흡사한 이름이를 사용하지 않도록 주의한다.
-<pre><code>
+```java
 // 나쁜 예
 // 계정 그룹을 표현하고자 했지만 List의 의미가 잘못 전달될 수 있다.
 accountList
@@ -74,7 +74,7 @@ XYZControllerForEfficientHandllingOfStrings , XYZControllerForEfficientStorageOf
 // 좋은 예
 // 계정 그룹을 표현한다면 
 accountGroup, bunchOfAccouns, 혹은 단순히 accounts 라고 명명한다.
-</code></pre>
+```
 
 ![1](https://user-images.githubusercontent.com/42139382/58452106-1a97c980-8151-11e9-92fc-c987d525089d.png)
 
@@ -85,7 +85,8 @@ accountGroup, bunchOfAccouns, 혹은 단순히 accounts 라고 명명한다.
 
 * Switch보다 다형성(polymorphism) 사용
  - switch 문은 작게 만들기 어렵다. 또한 '한 가지' 작업만 하는 switch 문도 만들기 어렵다. 본질적으로 switch 문은 N가지를 처리한다.
-<pre><code>
+
+```java
 public Money calculatePay(Employee e) throws InvalidEmployeeType {
     switch (e.type) {
         case COMMISSIONED:
@@ -98,7 +99,7 @@ public Money calculatePay(Employee e) throws InvalidEmployeeType {
             throw new InvalidEmployeeType(e.type);
     }
 }
-</code></pre>
+```
 
 #### 문제 
 1. 함수의 길이가 너무 길다.
@@ -113,7 +114,7 @@ public Money calculatePay(Employee e) throws InvalidEmployeeType {
 2. calculatePay, isPayday, deliverPay 등과 같은 함수는 Employee 인터페이스를 거쳐 호출된다.
 3. 다형성으로 인해 실제 파생 클래스의 함수가 실행된다.
  
-<pre><code>
+```java
 public abstract class Employee {
     public abstract boolean isPayday();
     public abstract Money calculatePay();
@@ -138,7 +139,7 @@ public class EmployeeFactoryImpl implements EmployeeFactory {
         }
     }
 }
-</code></pre>
+```
 
 * 함수 인수 최소화
  - 가급적이면 4개 이상의 인자를 피하도록 한다.
@@ -159,7 +160,7 @@ public class EmployeeFactoryImpl implements EmployeeFactory {
 ### 4. Style
 * 적절한 행 길이를 유지하라.(빈 행을 추가하도록 한다.)
 
-<pre><code>
+```java
 package fitnesse.wikitext.widgets;
 
 import java.util.regex.*;
@@ -183,7 +184,7 @@ public class BoldWidget extends ParentWidget {
         return html.toString();
     } 
 }
-</code></pre>
+```
  
 * 관련항목간의 거리를 최소화한다.
   - 변수는 사용하는 위치에 최대한 가까이 선언한다.
@@ -193,13 +194,15 @@ public class BoldWidget extends ParentWidget {
 
 ### 5. Data Structures
 * 자료는 추상화를 통해 내부 구현 정보를 노출하지 말아야 한다.
-<pre><code>
+
+```java
 public class Point {
     public double x;
     public double y;
 } 
-</code></pre>
-<pre><code>
+```
+
+```java
 public interface Point {
     double getX();
     double getY();
@@ -207,8 +210,7 @@ public interface Point {
     double getR();
     double getTheta();
     void setPolar(double r, double theta);
-
-</code></pre>
+```
 
 ### 6. Class
 * 높은 응집도를 유지하도록 한다.
@@ -233,11 +235,3 @@ public interface Point {
  - Repeatable : 테스트는 어떤 환경에서도 반복 실행 가능해야 한다.
  - Self-Validating : 테스트 boolean 값으로 결과를 내야 한다. 그렇지 않으면, 자동화에 걸림돌이 된다.
  - Timely : 테스트는 적시에 작성해야 한다. 실제 코드 직전에 작성해야 적절한 코드가 작성된다.
-
-
-
-
-
-
-
-
