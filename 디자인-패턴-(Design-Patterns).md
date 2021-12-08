@@ -1,6 +1,6 @@
-# design-pattern
+# 디자인 패턴(Design Patterns)
 
-## 1. 디자인패턴이란?  
+## 1. 디자인 패턴이란?  
 
 > "Descriptions of communicating objects and classes that are customized to solve a general design problem in a particular context."  
 > 특정한 상황에서 일반적인 설계 문제를 해결하기 위해 커스터마이징 된 상호교류하는 객체와 클래스에 대한 설명.  
