@@ -163,7 +163,7 @@
 
 ### 비용효율성
 #### 결함 처리 비용
-* 코드의 문제를 일찍 발견할수록 그로 인한 영양이 줄어들고 문제를 해결하는 비용이 줄어든다
+* 코드의 문제를 일찍 발견할수록 그로 인한 영향이 줄어들고 문제를 해결하는 비용이 줄어든다
 * 대부분의 버그는 코딩 단계에서 발생
 
 ![cost](https://steinkorsveien.files.wordpress.com/2020/04/capers-jones-applied-software-measurement-global-analysis-of-productivity-and-quality-v01-700x354-1.png)
