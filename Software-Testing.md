@@ -157,7 +157,8 @@
 * 테스트는 제품 보안에 도움이 됨 (Penetration testing & Security testing)
 * 테스트를 통한 보안취약점 제거를 통해 사용자의 신뢰를 얻을 수 있음
 
-### 제품 질 향상 Product Quality
+### 코드 및 제품 퀄리티 향상 Code & Product Quality
+* 코드 유지 보수성이 높아지고 코드의 질이 향상 됨
 * 요구 사항대로 완성된 양질의 제품을 제공 가능
 
 ### 비용효율성
