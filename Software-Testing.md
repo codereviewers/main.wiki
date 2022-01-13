@@ -149,15 +149,15 @@
 * 복잡한 시스템에 대해 설계 결함을 없애기는 어려움 (복잡한 시스템은 다루기 어렵기 때문)
 * 갭발 초기 단계에서 버그를 식별할 수 있다면 수정 비용 절감 가능
 
-### 고객 만족 Customer Satisfaction
+### 고객 만족 향상 Customer Satisfaction
 * 비즈니스의 궁극적 목표는 사용자(고객)에게 만족을 제공하는 것
 * S/W 테스트는 사용자 경험을 향상시키고 고객에게 만족스러운 사용 경험 제공할 수 있음
 
-### 보안 Security
+### 보안 강화 Security
 * 테스트는 제품 보안에 도움이 됨 (Penetration testing & Security testing)
 * 테스트를 통한 보안취약점 제거를 통해 사용자의 신뢰를 얻을 수 있음
 
-### 제품 질 향성Product Quality
+### 제품 질 향상 Product Quality
 * 요구 사항대로 완성된 양질의 제품을 제공 가능
 
 ### 비용효율성
