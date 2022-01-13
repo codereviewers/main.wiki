@@ -193,3 +193,53 @@ public static void tearDownClass() {
 }
 
 ```
+
+### 다양한 방식의 Testing 지원
+#### Exception Testing
+* `expected` 활용 
+```java
+@Test(expected = IndexOutOfBoundsException.class) 
+public void empty() { 
+    new ArrayList<Object>().get(0); 
+}
+```
+
+* `Try-Catch` 활용
+```java
+@Test
+public void testExceptionMessage() {
+    try {
+        new ArrayList<Object>().get(0);
+        fail("Expected an IndexOutOfBoundsException to be thrown");
+    } catch (IndexOutOfBoundsException anIndexOutOfBoundsException) {
+        assertThat(anIndexOutOfBoundsException.getMessage(), is("Index: 0, Size: 0"));
+    }
+}
+
+```
+
+#### Timeout Testing
+* `timeout` 속성 사용
+* 테스트가 명시한 milliseconds 보다 오래 걸리면 실패
+* 별도의 thread 에서 테스트를 실행하고, 테스트가 할당된 시간을 초과하면 JUnit은 실행 중인 thread 를 interrupt
+```java
+@Test(timeout=1000)
+public void testWithTimeout() {
+    ...
+}
+
+```
+
+
+#### Test 제외
+* `@Ignore` 사용
+* 테스트가 실패하기를 원하지 않는 경우 테스트를 일시적으로 사용 중지
+* message parameter를 통해 중지 사유를 기록
+
+```java
+@Ignore("Test is ignored as a demonstration")
+@Test
+public void testSame() {
+    assertThat(1, is(1));
+}
+```
